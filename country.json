@@ -1,0 +1,1004 @@
+{
+  "name": "Slovakia",
+  "slug": "slovakia",
+  "iso2": "SK",
+  "accent": "#0B4EA2",
+  "capital": "Bratislava",
+  "officialName": "Slovak Republic",
+  "tagline": "Slovensko.sk guidance for kraje, okresy and the Government Office",
+  "population": "≈5.4 million",
+  "departmentsOnline": 14,
+  "languages": [
+    "Slovak"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Routes filings through slovensko.sk and the responsible ministry",
+    "Separates kraj, okres and obec so the right office is named",
+    "Uses real Slovak programmes such as eZdravie, eDane and eVignette"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "interior",
+    "finance",
+    "labour",
+    "transport"
+  ],
+  "nationalFocus": "Electronic public services on slovensko.sk, health records in eZdravie, and social-insurance claims at Sociálna poisťovňa.",
+  "geo": {
+    "levels": [
+      "Kraj",
+      "Okres",
+      "Obec"
+    ],
+    "regions": [
+      {
+        "name": "Bratislavský kraj",
+        "districts": [
+          {
+            "name": "Bratislava I",
+            "areas": [
+              "Staré Mesto"
+            ]
+          },
+          {
+            "name": "Bratislava II",
+            "areas": [
+              "Ružinov",
+              "Vrakuňa"
+            ]
+          },
+          {
+            "name": "Senec",
+            "areas": [
+              "Senec",
+              "Bernolákovo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trnavský kraj",
+        "districts": [
+          {
+            "name": "Trnava",
+            "areas": [
+              "Trnava",
+              "Cífer"
+            ]
+          },
+          {
+            "name": "Dunajská Streda",
+            "areas": [
+              "Dunajská Streda",
+              "Šamorín"
+            ]
+          },
+          {
+            "name": "Piešťany",
+            "areas": [
+              "Piešťany",
+              "Vrbové"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trenčiansky kraj",
+        "districts": [
+          {
+            "name": "Trenčín",
+            "areas": [
+              "Trenčín",
+              "Nemšová"
+            ]
+          },
+          {
+            "name": "Prievidza",
+            "areas": [
+              "Prievidza",
+              "Bojnice"
+            ]
+          },
+          {
+            "name": "Považská Bystrica",
+            "areas": [
+              "Považská Bystrica",
+              "Púchov"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nitriansky kraj",
+        "districts": [
+          {
+            "name": "Nitra",
+            "areas": [
+              "Nitra",
+              "Šaľa"
+            ]
+          },
+          {
+            "name": "Nové Zámky",
+            "areas": [
+              "Nové Zámky",
+              "Šurany"
+            ]
+          },
+          {
+            "name": "Komárno",
+            "areas": [
+              "Komárno",
+              "Hurbanovo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Žilinský kraj",
+        "districts": [
+          {
+            "name": "Žilina",
+            "areas": [
+              "Žilina",
+              "Rajec"
+            ]
+          },
+          {
+            "name": "Martin",
+            "areas": [
+              "Martin",
+              "Vrútky"
+            ]
+          },
+          {
+            "name": "Liptovský Mikuláš",
+            "areas": [
+              "Liptovský Mikuláš",
+              "Liptovský Hrádok"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Banskobystrický kraj",
+        "districts": [
+          {
+            "name": "Banská Bystrica",
+            "areas": [
+              "Banská Bystrica",
+              "Zvolen"
+            ]
+          },
+          {
+            "name": "Lučenec",
+            "areas": [
+              "Lučenec",
+              "Fiľakovo"
+            ]
+          },
+          {
+            "name": "Brezno",
+            "areas": [
+              "Brezno",
+              "Podbrezová"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prešovský kraj",
+        "districts": [
+          {
+            "name": "Prešov",
+            "areas": [
+              "Prešov",
+              "Sabinov"
+            ]
+          },
+          {
+            "name": "Poprad",
+            "areas": [
+              "Poprad",
+              "Svit"
+            ]
+          },
+          {
+            "name": "Humenné",
+            "areas": [
+              "Humenné",
+              "Snina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Košický kraj",
+        "districts": [
+          {
+            "name": "Košice I",
+            "areas": [
+              "Košice-Staré Mesto"
+            ]
+          },
+          {
+            "name": "Košice-okolie",
+            "areas": [
+              "Moldava nad Bodvou",
+              "Medzev"
+            ]
+          },
+          {
+            "name": "Michalovce",
+            "areas": [
+              "Michalovce",
+              "Sobrance"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The National Council legislates, the president is head of state, and the Government of the Slovak Republic holds executive power.",
+  "executive": "Checked 2 December 2026: President Peter Pellegrini is head of state. Prime Minister Robert Fico leads his fourth cabinet (Smer-SD, Hlas-SD and the Slovak National Party) from the Government Office in Bratislava.",
+  "repoDescription": "Citizen desk for Slovakia built around the Government Office of the Slovak Republic, slovensko.sk and the ministries led from Bratislava under Prime Minister Robert Fico. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.vlada.gov.sk/",
+    "https://www.slovensko.sk/",
+    "https://www.health.gov.sk/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health of the Slovak Republic",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health steers public health, the three health-insurance companies, and the national electronic health record operated by the National Health Information Centre.",
+      "services": [
+        {
+          "name": "eZdravie patient summary",
+          "description": "Open the national electronic health record summary maintained by the National Health Information Centre for treatment in Slovakia."
+        },
+        {
+          "name": "eRecept prescription",
+          "description": "Retrieve an electronic prescription written into eZdravie so a pharmacy can dispense it without a paper form."
+        },
+        {
+          "name": "ePNka sick-note",
+          "description": "Follow an electronic temporary incapacity note shared between the physician, employer and Sociálna poisťovňa."
+        },
+        {
+          "name": "Public Health Authority notice",
+          "description": "Read an Úrad verejného zdravotníctva instruction on vaccination, outbreaks or drinking-water safety."
+        }
+      ],
+      "commonIssues": [
+        "eRecept not visible at the pharmacy",
+        "Insurance company mismatch on eZdravie",
+        "Lost electronic sick note",
+        "Vaccination record missing for school"
+      ],
+      "documentTips": [
+        "Use the rodné číslo exactly as printed on the občiansky preukaz.",
+        "A specialist referral should name the provider code before you book."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open an eZdravie summary",
+          "steps": [
+            {
+              "title": "Confirm insurance",
+              "body": "Check whether VšZP, Dôvera or Union is the insurer recorded for the patient."
+            },
+            {
+              "title": "Authenticate on the portal",
+              "body": "Sign in with the eID chip or the slovensko.sk identity provider the NCZI accepts."
+            },
+            {
+              "title": "Download the summary",
+              "body": "Save the patient summary and take it to the treating clinic if the local system cannot read eZdravie."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Research, Development and Youth of the Slovak Republic",
+      "icon": "GraduationCap",
+      "description": "This ministry sets the curriculum, funds regional schools, recognises foreign diplomas, and backs youth work through IUVENTA and the research infrastructure at CVTI SR.",
+      "services": [
+        {
+          "name": "Foreign diploma recognition",
+          "description": "Ask the ministry’s recognition centre to compare a foreign school-leaving or higher-education diploma with the Slovak qualification."
+        },
+        {
+          "name": "IUVENTA youth grant",
+          "description": "Apply for an IUVENTA programme that funds youth work, volunteering and school exchanges."
+        },
+        {
+          "name": "CVTI SR research library",
+          "description": "Request bibliographic and research-information services from the Slovak Centre of Scientific and Technical Information."
+        },
+        {
+          "name": "State School Inspection follow-up",
+          "description": "Read a Štátna školská inšpekcia finding and the corrective steps a school must report."
+        }
+      ],
+      "commonIssues": [
+        "Diploma recognition waiting on a translation",
+        "School catchment dispute between okresy",
+        "Maturita result not on the record",
+        "Youth-grant budget line rejected"
+      ],
+      "documentTips": [
+        "Diplomas need a sworn Slovak translation and an apostille when they were issued abroad.",
+        "Name the school’s official code, not only the building address."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for diploma recognition",
+          "steps": [
+            {
+              "title": "Collect the diploma",
+              "body": "Obtain the original diploma, transcript and a sworn translation into Slovak."
+            },
+            {
+              "title": "File with the recognition centre",
+              "body": "Submit the packet to the ministry centre that handles academic recognition."
+            },
+            {
+              "title": "Track the decision",
+              "body": "Watch the electronic mailbox on slovensko.sk for the recognition decision or a request for missing pages."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior of the Slovak Republic",
+      "icon": "Shield",
+      "description": "The interior ministry issues identity cards and passports, runs the aliens police, civil protection and the Fire and Rescue Corps, and keeps the address and vehicle registers used by district offices.",
+      "services": [
+        {
+          "name": "Občiansky preukaz with chip",
+          "description": "Apply at a client centre of the interior ministry for the chip identity card used to sign in to slovensko.sk."
+        },
+        {
+          "name": "Cestovný pas",
+          "description": "Order a Slovak passport from the same client-centre network that issues identity documents."
+        },
+        {
+          "name": "Residence of a foreign national",
+          "description": "File a stay application with the aliens police of the Ministry of Interior for temporary or permanent residence."
+        },
+        {
+          "name": "Address register extract",
+          "description": "Request an extract from the register of addresses maintained for municipalities and district offices."
+        }
+      ],
+      "commonIssues": [
+        "Chip eID fails at the reader",
+        "Passport appointment full in Bratislava",
+        "Residence card delayed past the stamp",
+        "Vehicle register still shows a sold car"
+      ],
+      "documentTips": [
+        "Bring the previous document even if it is damaged.",
+        "Residence files need a purpose of stay and proof of accommodation in the named obec."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Replace a chip identity card",
+          "steps": [
+            {
+              "title": "Book the client centre",
+              "body": "Choose the okres client centre that holds your permanent address, or a centre that accepts any resident."
+            },
+            {
+              "title": "Photograph and fingerprints",
+              "body": "Attend in person so the ministry can capture biometrics for the chip card."
+            },
+            {
+              "title": "Activate slovensko.sk",
+              "body": "After pickup, set the electronic identity so tax, health and social desks can read your login."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance of the Slovak Republic",
+      "icon": "Banknote",
+      "description": "The finance ministry supervises the state budget, the State Treasury and Finančná správa, which collects income tax, VAT and customs for the Slovak Republic.",
+      "services": [
+        {
+          "name": "eDane income-tax filing",
+          "description": "File a personal or corporate income-tax return through the Finančná správa eDane service."
+        },
+        {
+          "name": "VAT control statement",
+          "description": "Submit the kontrolný výkaz VAT control statement required from Slovak VAT payers."
+        },
+        {
+          "name": "State Treasury payment",
+          "description": "Pay a tax or fee to the correct Štátna pokladnica account quoted on the assessment."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Lodge an import or export declaration with the customs branch of Finančná správa."
+        }
+      ],
+      "commonIssues": [
+        "eDane rejects the qualified certificate",
+        "VAT control statement line mismatch",
+        "Refund still open after the deadline",
+        "Wrong IBAN on a treasury payment"
+      ],
+      "documentTips": [
+        "Use the DIČ printed by Finančná správa, not a foreign tax number, as the primary identifier.",
+        "Keep the electronic delivery receipt from the tax mailbox."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File an eDane return",
+          "steps": [
+            {
+              "title": "Check the DIČ",
+              "body": "Confirm the tax identification number and the tax office that holds the file."
+            },
+            {
+              "title": "Complete eDane",
+              "body": "Fill the return for the correct year and attach the required schedules."
+            },
+            {
+              "title": "Pay or claim",
+              "body": "Pay through the State Treasury reference or wait for the assessment if a refund is due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour, Social Affairs and Family of the Slovak Republic",
+      "icon": "HandHeart",
+      "description": "Labour offices, family benefits and the pension and sickness insurance run by Sociálna poisťovňa sit under this ministry, which also sets the minimum wage and labour inspection rules.",
+      "services": [
+        {
+          "name": "Sociálna poisťovňa eSlužby",
+          "description": "View pension insurance periods and submit a sickness or pension claim in the social insurer’s electronic services."
+        },
+        {
+          "name": "Unemployment registration",
+          "description": "Register as a jobseeker at the ústredie práce, sociálnych vecí a rodiny for the okres of residence."
+        },
+        {
+          "name": "Parental allowance",
+          "description": "Claim rodičovský príspevok from the office of labour, social affairs and family."
+        },
+        {
+          "name": "Labour inspection complaint",
+          "description": "Report a wage or safety breach to the National Labour Inspectorate."
+        }
+      ],
+      "commonIssues": [
+        "Missing insurance years at Sociálna poisťovňa",
+        "Jobseeker registration closed the benefit",
+        "Parental allowance overlap with maternity",
+        "Employer did not report the start of work"
+      ],
+      "documentTips": [
+        "Insurance claims need the employer’s registration number from the social-insurance statement.",
+        "Family benefits follow the child and the carer’s residence in the obec."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register at the labour office",
+          "steps": [
+            {
+              "title": "Choose the okres office",
+              "body": "The competent labour office is the one for your permanent address."
+            },
+            {
+              "title": "Bring identity and the end-of-job paper",
+              "body": "Take the občiansky preukaz and the employer’s confirmation that employment ended."
+            },
+            {
+              "title": "Agree the job-search plan",
+              "body": "Sign the individual action plan so unemployment support can be assessed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport of the Slovak Republic",
+      "icon": "Train",
+      "description": "Transport policy, railways, civil aviation and the motorway network coordinated with Národná diaľničná spoločnosť are the ministry’s field, including the electronic vignette.",
+      "services": [
+        {
+          "name": "eVignette motorway ticket",
+          "description": "Buy the electronic diaľničná známka tied to a number plate for Slovak motorways and expressways."
+        },
+        {
+          "name": "Driving licence exchange",
+          "description": "Exchange a foreign licence or renew a Slovak vodičský preukaz through the transport authority route used by district offices."
+        },
+        {
+          "name": "Rail passenger right",
+          "description": "Claim under the railway passenger rules supervised by the ministry when a Železničná spoločnosť Slovensko service fails."
+        },
+        {
+          "name": "Civil aviation licence query",
+          "description": "Ask the transport ministry’s aviation administration about a pilot or aircraft document."
+        }
+      ],
+      "commonIssues": [
+        "Vignette not matched to the plate",
+        "Licence exchange needs an apostille",
+        "Rail compensation refused",
+        "Vehicle still registered to the seller"
+      ],
+      "documentTips": [
+        "The vignette is linked to the plate, so a plate change needs a new record.",
+        "Licence exchanges need a translation of the foreign document."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Buy an electronic vignette",
+          "steps": [
+            {
+              "title": "Read the plate carefully",
+              "body": "Enter the number plate exactly as issued, including the country code if the vehicle is foreign."
+            },
+            {
+              "title": "Pick the duration",
+              "body": "Choose a 1-day, 10-day, 30-day or annual vignette for the vehicle category."
+            },
+            {
+              "title": "Keep the confirmation",
+              "body": "Save the payment receipt; enforcement cameras read the plate, not a sticker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Rural Development of the Slovak Republic",
+      "icon": "Wheat",
+      "description": "Farm payments, rural development and food control run through this ministry and the Agricultural Paying Agency, which holds the land-parcel identification system used for subsidies.",
+      "services": [
+        {
+          "name": "PPA direct payment",
+          "description": "Submit a single application for direct payments to the Agricultural Paying Agency."
+        },
+        {
+          "name": "LPIS parcel check",
+          "description": "Review the land-parcel map the paying agency uses before you declare hectares."
+        },
+        {
+          "name": "Food inspection follow-up",
+          "description": "Respond to a Štátna veterinárna a potravinová správa finding on a food business."
+        },
+        {
+          "name": "Rural development project",
+          "description": "Apply for a rural-development measure published by the ministry and the paying agency."
+        }
+      ],
+      "commonIssues": [
+        "LPIS boundary overlaps a neighbour",
+        "Direct payment reduced for a missing condition",
+        "Animal identification number mismatch",
+        "Late single application"
+      ],
+      "documentTips": [
+        "Declare only parcels that appear in your LPIS extract.",
+        "Veterinary certificates must match the holding number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File a direct-payment application",
+          "steps": [
+            {
+              "title": "Open the PPA portal",
+              "body": "Sign in as the farm holder registered with the Agricultural Paying Agency."
+            },
+            {
+              "title": "Confirm parcels",
+              "body": "Match each declared block to the LPIS map and the crop."
+            },
+            {
+              "title": "Submit before the deadline",
+              "body": "Send the single application and watch the portal for a control request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy",
+      "name": "Ministry of Economy of the Slovak Republic",
+      "icon": "Factory",
+      "description": "Industry, energy prices, investment promotion through SARIO and support for small firms via the Slovak Business Agency are coordinated by the economy ministry.",
+      "services": [
+        {
+          "name": "SARIO investor service",
+          "description": "Ask the Slovak Investment and Trade Development Agency for a site, incentive or supplier introduction."
+        },
+        {
+          "name": "Slovak Business Agency advice",
+          "description": "Book advisory support from the Slovak Business Agency for a small or medium-sized enterprise."
+        },
+        {
+          "name": "Energy-price consumer query",
+          "description": "Raise a household energy complaint that falls under the ministry’s price and regulatory coordination."
+        },
+        {
+          "name": "Trade-licence guidance",
+          "description": "Find which živnostenský úrad of the district office issues the trade licence your activity needs."
+        }
+      ],
+      "commonIssues": [
+        "Incentive application missing the investment plan",
+        "Trade licence bound to the wrong address",
+        "SARIO site data out of date",
+        "Energy bill not itemised"
+      ],
+      "documentTips": [
+        "Trade licences are issued at the district office, not at the ministry building.",
+        "Incentive files need financial statements and a location in a named kraj."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask SARIO about an investment site",
+          "steps": [
+            {
+              "title": "Describe the project",
+              "body": "State the sector, jobs and which kraj you are considering."
+            },
+            {
+              "title": "Share company documents",
+              "body": "Provide the extract from the commercial register and the latest accounts."
+            },
+            {
+              "title": "Review the incentive map",
+              "body": "Compare the state-aid conditions SARIO quotes before you reserve land."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice of the Slovak Republic",
+      "icon": "Scale",
+      "description": "Courts, the commercial register, prisons and the Slov-Lex legal code sit with the justice ministry, which also publishes how to obtain electronically signed court filings.",
+      "services": [
+        {
+          "name": "Commercial register extract",
+          "description": "Order an výpis from the Obchodný register for a Slovak company."
+        },
+        {
+          "name": "Slov-Lex consolidated law",
+          "description": "Read the consolidated wording of a statute in the Slov-Lex collection."
+        },
+        {
+          "name": "Court electronic filing",
+          "description": "Submit a filing to a Slovak court using the electronic method the ministry prescribes."
+        },
+        {
+          "name": "Free legal aid",
+          "description": "Ask the Legal Aid Centre whether a civil or asylum matter qualifies for subsidised representation."
+        }
+      ],
+      "commonIssues": [
+        "Commercial register still lists a resigned executive",
+        "Court filing rejected for the signature type",
+        "Slov-Lex article number confused with the bill",
+        "Legal-aid means test"
+      ],
+      "documentTips": [
+        "Register extracts should be the officially signed PDF, not a screenshot.",
+        "Court filings need the case number once a file is open."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Order a commercial-register extract",
+          "steps": [
+            {
+              "title": "Identify the company",
+              "body": "Use the IČO identification number rather than a similar trade name."
+            },
+            {
+              "title": "Request the signed extract",
+              "body": "Order the electronic extract that carries the register’s seal."
+            },
+            {
+              "title": "Check executives and capital",
+              "body": "Read the current štatutárny orgán and share capital before you sign a contract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign-affairs",
+      "name": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "icon": "Globe",
+      "description": "The ministry runs Slovak diplomacy, EU coordination and consular protection for citizens abroad. Passports themselves are issued by the interior ministry at home.",
+      "services": [
+        {
+          "name": "Consular protection abroad",
+          "description": "Contact a Slovak embassy or consulate for emergency assistance, a lost passport report, or a return document."
+        },
+        {
+          "name": "Apostille guidance",
+          "description": "Confirm whether a Slovak public document needs an apostille for use in a named foreign state."
+        },
+        {
+          "name": "EU coordination note",
+          "description": "Read the ministry’s position on a European file that affects residents or firms in Slovakia."
+        },
+        {
+          "name": "Visa information for visitors",
+          "description": "See which representation accepts a visa application to enter Slovakia and the Schengen area."
+        }
+      ],
+      "commonIssues": [
+        "Consulate cannot issue a full passport",
+        "Apostille refused for a private document",
+        "Emergency travel document delay",
+        "Visa file lodged at the wrong mission"
+      ],
+      "documentTips": [
+        "Report a lost passport to the local police and the nearest Slovak mission.",
+        "Apostilles are for public documents; private contracts follow a different path."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask a mission for consular help",
+          "steps": [
+            {
+              "title": "Find the competent mission",
+              "body": "Use the ministry’s mission list for the country where you are, including honorary consulates."
+            },
+            {
+              "title": "Prove identity",
+              "body": "Provide any remaining identity document, a police report, and a contact in Slovakia."
+            },
+            {
+              "title": "Collect the emergency document",
+              "body": "Follow the mission’s instructions for an emergency travel document if a full passport must wait for the interior ministry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment of the Slovak Republic",
+      "icon": "Trees",
+      "description": "Nature protection, environmental impact assessment, waste rules and the Slovak Hydrometeorological Institute’s warnings are coordinated by the environment ministry.",
+      "services": [
+        {
+          "name": "EIA screening",
+          "description": "Submit or follow an environmental impact assessment under the ministry’s EIA process."
+        },
+        {
+          "name": "Enviroportál filing",
+          "description": "Use Enviroportál for published assessments, permits and public comments."
+        },
+        {
+          "name": "SHMÚ warning",
+          "description": "Read a Slovak Hydrometeorological Institute warning for flood, wind or air quality in your kraj."
+        },
+        {
+          "name": "Protected-area permit",
+          "description": "Ask for consent to an activity inside a protected area managed under Štátna ochrana prírody."
+        }
+      ],
+      "commonIssues": [
+        "EIA missing a neighbour notice",
+        "Waste permit tied to the wrong facility",
+        "Flood warning area misunderstood",
+        "Tree-cutting consent in a protected zone"
+      ],
+      "documentTips": [
+        "EIA files must describe the cadastral parcels, not only a marketing name for the site.",
+        "Public comments need to be lodged inside the published window."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Follow an EIA on Enviroportál",
+          "steps": [
+            {
+              "title": "Find the case",
+              "body": "Search Enviroportál for the project name and the kraj where the site sits."
+            },
+            {
+              "title": "Read the scope",
+              "body": "Check whether the case is a screening or a full assessment."
+            },
+            {
+              "title": "File a comment or a response",
+              "body": "Submit a public comment, or, if you are the developer, answer the authority’s questions before the deadline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence of the Slovak Republic",
+      "icon": "Shield",
+      "description": "The defence ministry directs the Armed Forces of the Slovak Republic, military service questions, and defence planning inside NATO and the European Union.",
+      "services": [
+        {
+          "name": "Professional soldier recruitment",
+          "description": "Apply to the Armed Forces recruitment process published by the ministry."
+        },
+        {
+          "name": "Military service record",
+          "description": "Request confirmation of service for pension or employment use."
+        },
+        {
+          "name": "Defence industry licence query",
+          "description": "Ask which licence a defence-related export needs under the ministry’s control rules."
+        },
+        {
+          "name": "Reserve obligation information",
+          "description": "Read how a reserve obligation is recorded for a citizen of the Slovak Republic."
+        }
+      ],
+      "commonIssues": [
+        "Service record name does not match the current ID",
+        "Recruitment medical deferred",
+        "Export licence commodity code unclear",
+        "Reserve call-up sent to an old address"
+      ],
+      "documentTips": [
+        "Service certificates should match the name in the military record before you ask Sociálna poisťovňa to use them.",
+        "Recruitment files need the občiansky preukaz and education documents."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a service record",
+          "steps": [
+            {
+              "title": "Identify the unit and years",
+              "body": "State the formation and the years of service as you remember them."
+            },
+            {
+              "title": "Prove identity",
+              "body": "Attach a copy of the občiansky preukaz so the personnel office can match the file."
+            },
+            {
+              "title": "Collect the certificate",
+              "body": "Use the signed record for a pension or employer; ask for a correction if a posting is missing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture of the Slovak Republic",
+      "icon": "Landmark",
+      "description": "Heritage monuments, national cultural institutions, the media regulator relationship and cultural funds are the culture ministry’s remit across the kraje.",
+      "services": [
+        {
+          "name": "Monument consent",
+          "description": "Apply for consent before altering a national cultural monument listed by the monuments board."
+        },
+        {
+          "name": "Cultural fund grant",
+          "description": "Submit a project to a cultural fund the ministry oversees for arts, heritage or minority culture."
+        },
+        {
+          "name": "Museum export licence",
+          "description": "Ask whether a cultural object needs a licence before it leaves Slovakia."
+        },
+        {
+          "name": "Audiovisual fund signpost",
+          "description": "Find the Audiovisual Fund route for a Slovak film or television project."
+        }
+      ],
+      "commonIssues": [
+        "Works started before monument consent",
+        "Grant report overdue",
+        "Export of a listed object stopped at the border",
+        "Fund application in the wrong call"
+      ],
+      "documentTips": [
+        "Monument files need current photographs and the parcel number.",
+        "Grant budgets should separate public subsidy from other income."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for monument consent",
+          "steps": [
+            {
+              "title": "Confirm the listing",
+              "body": "Check the monuments board record for the object and its protection level."
+            },
+            {
+              "title": "Describe the works",
+              "body": "Attach drawings and a short method statement for the alteration."
+            },
+            {
+              "title": "Wait for consent",
+              "body": "Do not start irreversible work until the written consent is in the electronic mailbox."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "informatization",
+      "name": "Ministry of Investments, Regional Development and Informatization of the Slovak Republic",
+      "icon": "Radio",
+      "description": "MIRRI runs the digital state: slovensko.sk, the data office, EU funds for regions, and the architecture that other ministries use for electronic filings.",
+      "services": [
+        {
+          "name": "slovensko.sk electronic mailbox",
+          "description": "Activate the official electronic mailbox where ministries deliver decisions."
+        },
+        {
+          "name": "EU funds call for a kraj",
+          "description": "Find a regional-development call financed from EU funds and published for Slovak beneficiaries."
+        },
+        {
+          "name": "Data quality report",
+          "description": "See how a base register the ministry stewards is supposed to be corrected when an address or identifier is wrong."
+        },
+        {
+          "name": "Assisted digital point",
+          "description": "Locate an assisted point where staff help a resident complete a slovensko.sk filing."
+        }
+      ],
+      "commonIssues": [
+        "Mailbox not activated so a decision is missed",
+        "EU-funds call closed",
+        "Address register disagrees with the občiansky preukaz",
+        "Login fails after an eID renewal"
+      ],
+      "documentTips": [
+        "Activate the electronic mailbox before you wait for a decision to arrive on paper.",
+        "EU-fund applications must match the beneficiary’s IČO and the project’s kraj."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Activate the electronic mailbox",
+          "steps": [
+            {
+              "title": "Sign in with eID",
+              "body": "Use the chip identity card or another identifier slovensko.sk lists as valid."
+            },
+            {
+              "title": "Consent to electronic delivery",
+              "body": "Confirm you will receive official decisions in the mailbox."
+            },
+            {
+              "title": "Open a test message",
+              "body": "Check that you can read a delivery, because unread decisions can still take legal effect."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
